@@ -1,0 +1,25 @@
+{
+  "nickname": "pepetono77",
+  "nombre": "juan",
+  "apellido": "fontes",
+  "correo": "emnailsitox2@gmail.com",
+  "fechaEliminacion": "2025-11-15",
+  "propuestas": [
+    {
+      "titulo": "titulo",
+      "descripcion": "descripcaion jeje",
+      "lugar": "lugar",
+      "tipoEspectaculo": "Comedia",
+      "colaboraciones": [
+        {
+          "id": 30,
+          "monto": 1000.0,
+          "fecha": "Sat Nov 15 00:00:00 UYT 2025",
+          "tipoRetorno": "",
+          "colaborador": "colaboradorPrueba"
+        }
+      ]
+    }
+  ],
+  "backup_version": "1.0"
+}

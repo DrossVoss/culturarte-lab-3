@@ -1,0 +1,25 @@
+{
+  "nickname": "PPP",
+  "nombre": "PPP",
+  "apellido": "PPP",
+  "correo": "PPP@mail.com",
+  "contrasena": "1234",
+  "fechaEliminacion": "2025-11-15",
+  "propuestas": [
+    {
+      "titulo": "AAA",
+      "descripcion": "AAA",
+      "estadoActual": "FINANCIADA",
+      "fechaPublicada": "Sat Nov 15 00:00:00 UYT 2025",
+      "fechaRealizacion": "logica.Propuesta@71c71231",
+      "hora": "10:10",
+      "imagen": "logica.Propuesta@71c71231",
+      "lugar": "AAA",
+      "montoNecesario": 300,
+      "montoRecaudado": 300,
+      "precioEntrada": 300,
+      "tipoEspectaculo": "Teatro",
+      "tipoRetorno": "Entrada",
+      "proponenteId": "PPP"
+    }
+  ],

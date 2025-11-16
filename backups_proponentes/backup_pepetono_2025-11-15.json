@@ -1,0 +1,10 @@
+{
+  "nickname": "pepetono",
+  "nombre": "juan",
+  "apellido": "fontes",
+  "correo": "emnailsitox2@gmail.com",
+  "fechaEliminacion": "2025-11-15",
+  "propuestas": [
+    { "titulo": "titulo" }
+  ]
+}
